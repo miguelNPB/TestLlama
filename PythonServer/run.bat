@@ -1,0 +1,3 @@
+start cmd /k testmodel.llamafile --nobrowser
+
+start cmd /k uvicorn main:app --reload --host 0.0.0.0 --port 8000
